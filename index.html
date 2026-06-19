@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eight Weeks, One Heartbeat</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<div class="background-hearts"></div>
+
+<header>
+  <h1>Eight Weeks, One Heartbeat</h1>
+  <p class="subtitle">Honey ❤️ Meenu</p>
+</header>
+
+<!-- LIVE DISTANCE -->
+<section class="card">
+  <h2>🌍 Distance Between Us</h2>
+  <div class="map-line">
+    <div class="city">🇬🇧 UK (Honey)</div>
+    <div class="heart">💗</div>
+    <div class="city">🇮🇳 India (Meenu)</div>
+  </div>
+  <p class="romantic-line">
+    “No matter how many kilometers, you are still my closest person.”
+  </p>
+</section>
+
+<!-- TIME ZONES -->
+<section class="card">
+  <h2>⏰ Our Time</h2>
+  <div class="time-grid">
+    <div>
+      <h3>Honey (UK)</h3>
+      <p id="ukTime"></p>
+    </div>
+    <div>
+      <h3>Meenu (India)</h3>
+      <p id="indiaTime"></p>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="card">
+  <h2>📅 Our Story Timeline</h2>
+  <div class="timeline">
+
+    <div class="event" onclick="openModal('We began on 18 April 2026 💖 The day everything changed.')">
+      18 April 2026 — We began
+    </div>
+
+    <div class="event" onclick="openModal('3:41 PM, 27 April 2026 💐 First flowers & chocolates. A memory forever.')">
+      27 April 2026 — First Flowers & Chocolates
+    </div>
+
+    <div class="event" onclick="openModal('A soft emotional moment... we met Little Meenu and supported each other deeply 💞')">
+      Met Little Meenu — Emotional Support Moment
+    </div>
+
+    <div class="event" onclick="openModal('12:42 AM, 12 June 2026 ❤️ First I Love You — the moment everything became real.')">
+      12 June 2026 — First I Love You
+    </div>
+
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="card">
+  <h2>🏆 Love Achievements</h2>
+
+  <div class="achievements">
+    <div class="unlocked">💖 First Flowers</div>
+    <div class="unlocked">❤️ First I Love You</div>
+    <div class="unlocked">🌱 Started Our Story</div>
+
+    <div class="locked">🌊 River-side Date</div>
+    <div class="locked">🍽️ Dinner Together</div>
+    <div class="locked">👕 Matching Clothes</div>
+    <div class="locked">✈️ First Trip Together</div>
+    <div class="locked">🎉 First Anniversary</div>
+  </div>
+</section>
+
+<!-- PROMISE LIST -->
+<section class="card">
+  <h2>💌 Things We Will Do</h2>
+  <ul class="promise">
+    <li>River-side walk</li>
+    <li>Matching clothes</li>
+    <li>Dinner together</li>
+    <li>Traveling together</li>
+    <li>Watching sunrise together</li>
+    <li>Holding hands after long distance ends</li>
+  </ul>
+</section>
+
+<!-- MEMORY WALL -->
+<section class="card">
+  <h2>📸 Memory Wall</h2>
+  <div class="memory-grid">
+    <div class="photo">💌 Memory 1</div>
+    <div class="photo">🌸 Memory 2</div>
+    <div class="photo">💖 Memory 3</div>
+    <div class="photo">🌙 Memory 4</div>
+  </div>
+</section>
+
+<!-- DAILY MESSAGE -->
+<section class="card">
+  <h2>🌙 Daily Love Message</h2>
+  <p id="loveMessage"></p>
+</section>
+
+<!-- SECRET -->
+<div class="secret-heart" onclick="revealSecret()">💗</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span onclick="closeModal()" class="close">&times;</span>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
